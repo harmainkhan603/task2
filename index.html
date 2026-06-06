@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catchhub</title>
+  <link rel="icon" href="favicon.jpg"/>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet"/>
+  <style>
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Barlow', sans-serif;
+      background: #f0f0f0;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    .hero {
+      background: linear-gradient(180deg, #ffffff 0%, #e8e8e8 100%);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 55px 70px 45px 70px;
+    }
+
+    .hero-left {
+      max-width: 360px;
+    }
+
+    .catchhub-logo-wrap {
+      background: transparent;
+      margin-bottom: 16px;
+      width: 210px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+    }
+
+    .catchhub-logo-wrap img {
+      width: 210px;
+      border-radius: 6px;
+    }
+
+    .tagline-bold {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: #1a1a1a;
+      margin-bottom: 5px;
+    }
+
+    .tagline-light {
+      font-size: 14px;
+      color: #888;
+      font-weight: 300;
+      margin-bottom: 30px;
+    }
+
+    .btns {
+      display: flex;
+      gap: 12px;
+    }
+
+    .btns img {
+      height: 48px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .btns img:hover {
+      opacity: 0.88;
+    }
+
+    .hero-right {
+      flex: 1;
+      display: flex;
+      justify-content: flex-end;
+      padding-left: 40px;
+    }
+
+    .hero-right img {
+      width: 460px;
+      max-width: 100%;
+      filter: drop-shadow(0 16px 36px rgba(0,0,0,0.10));
+    }
+
+    .channels {
+      background: linear-gradient(180deg, #e8e8e8 0%, #f0f0f0 50%, #e8e8e8 100%);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 85px 70px;
+      gap: 50px;
+    }
+
+    .channels .phones {
+      flex: 1;
+    }
+
+    .channels .phones img {
+      width: 400px;
+      max-width: 100%;
+      filter: drop-shadow(0 18px 44px rgba(0,0,0,0.16));
+    }
+
+    .messages {
+      background: linear-gradient(180deg, #ececec 0%, #f5f5f5 50%, #ececec 100%);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 85px 70px;
+      gap: 50px;
+    }
+
+    .messages .phones {
+      flex: 1;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .messages .phones img {
+      width: 410px;
+      max-width: 100%;
+      filter: drop-shadow(0 18px 44px rgba(0,0,0,0.13));
+    }
+
+    .text-block {
+      max-width: 320px;
+    }
+
+    .section-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      color: #1e1e1e;
+      margin-bottom: 16px;
+    }
+
+    .section-desc {
+      font-size: 16px;
+      color: #888;
+      font-weight: 300;
+      line-height: 1.85;
+    }
+
+    .future {
+      background: linear-gradient(180deg, #e8e8e8 0%, #f0f0f0 50%, #e8e8e8 100%);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 85px 70px;
+      gap: 50px;
+    }
+
+    .future .phones {
+      flex: 1;
+    }
+
+    .future .phones img {
+      width: 360px;
+      max-width: 100%;
+      filter: drop-shadow(0 18px 44px rgba(0,0,0,0.13));
+    }
+
+    .future-text {
+      max-width: 340px;
+    }
+
+    .future-icons {
+      width: 100%;
+      max-width: 320px;
+      margin-bottom: 26px;
+      filter: invert(0.65);
+    }
+
+    footer {
+      background: linear-gradient(180deg, #ececec 0%, #f5f5f5 100%);
+      text-align: center;
+      padding: 56px 40px 44px;
+    }
+
+    footer p.dl-text {
+      font-size: 17px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .footer-btns {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+
+    .footer-btns img {
+      height: 48px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .footer-btns img:hover {
+      opacity: 0.88;
+    }
+
+    footer p.contact-line {
+      font-size: 14px;
+      color: #888;
+      margin-bottom: 30px;
+    }
+
+    footer p.contact-line a {
+      color: #0066cc;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    footer p.contact-line a:hover {
+      text-decoration: underline;
+    }
+
+    .peratude img {
+      width: 90px;
+      opacity: 0.75;
+    }
+
+    @media (max-width: 880px) {
+      .hero,
+      .channels,
+      .messages,
+      .future {
+        flex-direction: column;
+        padding: 44px 24px;
+        text-align: center;
+      }
+
+      .messages {
+        flex-direction: column-reverse;
+      }
+
+      .hero-right,
+      .channels .phones,
+      .messages .phones,
+      .future .phones {
+        justify-content: center;
+        padding-left: 0;
+      }
+
+      .hero-right img,
+      .channels .phones img,
+      .messages .phones img,
+      .future .phones img {
+        width: 100%;
+        max-width: 340px;
+      }
+
+      .hero-left,
+      .text-block,
+      .future-text {
+        max-width: 100%;
+      }
+
+      .btns {
+        justify-content: center;
+      }
+
+      .catchhub-logo-wrap {
+        margin: 0 auto 16px auto;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-left">
+      <div class="catchhub-logo-wrap">
+        <img src="logo.png" alt="Catchhub"/>
+      </div>
+      <p class="tagline-bold">WATCH. COMMUNICATE. CREATE.</p>
+      <p class="tagline-light">Everything you need to socialise</p>
+      <div class="btns">
+        <img src="play_store.png" alt="Android App Store"/>
+        <img src="app_store.png" alt="Apple App Store"/>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="top_screens.png" alt="App preview"/>
+    </div>
+  </section>
+
+  <section class="channels">
+    <div class="phones">
+      <img src="sec_screens.png" alt="Channels feature"/>
+    </div>
+    <div class="text-block">
+      <h2 class="section-title">CHANNELS</h2>
+      <p class="section-desc">
+        Enjoy the videos and music you love.<br/>
+        Create your own business<br/>
+        or entertainment channel.
+      </p>
+    </div>
+  </section>
+
+  <section class="messages">
+    <div class="text-block">
+      <h2 class="section-title">MESSAGES</h2>
+      <p class="section-desc">
+        Communicate seamlessly.<br/>
+        Create your own professional<br/>
+        or social group chat
+      </p>
+    </div>
+    <div class="phones">
+      <img src="thhh_screens.png" alt="Messages feature"/>
+    </div>
+  </section>
+
+  <section class="future">
+    <div class="phones">
+      <img src="for_screens.png" alt="Future features"/>
+    </div>
+    <div class="future-text">
+      <img src="vectors.png" alt="Feature icons" class="future-icons"/>
+      <h2 class="section-title">IN FUTURE</h2>
+      <p class="section-desc">
+        Communicate seamlessly.<br/>
+        Create your own professional<br/>
+        or social group chat
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p class="dl-text">For download click here:</p>
+    <div class="footer-btns">
+      <img src="play_store.png" alt="Android App Store"/>
+      <img src="app_store.png" alt="Apple App Store"/>
+    </div>
+    <p class="contact-line">
+      Any questions? Feel free to <a href="#">CONTACT US</a>
+    </p>
+    <div class="peratude">
+      <img src="peratude.png" alt="Peratude"/>
+    </div>
+  </footer>
+
+</body>
+</html>
